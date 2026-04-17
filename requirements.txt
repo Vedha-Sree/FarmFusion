@@ -1,0 +1,13 @@
+# Install one by one
+pip install streamlit
+pip install python-dotenv
+pip install sentence-transformers
+pip install faiss-cpu
+pip install numpy
+pip install pandas
+pip install plotly
+pip install SpeechRecognition
+pip install gtts
+pip install pygame
+pip install deep-translator
+pip install requests
